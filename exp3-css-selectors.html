@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 3 - CSS Selectors &amp; Specificity</title>
+<!-- External stylesheet -->
+<link rel="stylesheet" href="exp3-css-selectors.css">
+<!-- Internal stylesheet -->
+<style>
+  .box {
+    background-color: #eef3fb;
+  }
+  /* Internal style targeting the same paragraph as the external "p" rule,
+     and the inline style below, to demonstrate specificity */
+  #special-note {
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+
+<h1>CSS Selectors &amp; Specificity Demo</h1>
+
+<div class="box">
+  <p>This paragraph is styled by an <strong>element selector</strong> (<code>p</code>) defined in the external stylesheet.</p>
+
+  <p class="highlight">This paragraph has a <strong>class selector</strong> (<code>.highlight</code>) applied, also from the external stylesheet.</p>
+
+  <p id="special-note">This paragraph has an <strong>ID selector</strong> (<code>#special-note</code>). Its color comes from the external file, but its italic styling comes from the internal <code>&lt;style&gt;</code> block &mdash; showing that ID selectors are more specific than element selectors.</p>
+
+  <!-- Inline style -->
+  <p style="color: crimson; font-weight: bold;">
+    This paragraph uses an <strong>inline style</strong> attribute directly on the tag.
+    Inline styles have the highest specificity and will always override external
+    and internal stylesheet rules for the same property on the same element.
+  </p>
+</div>
+
+<div class="box">
+  <h3>Specificity Order (lowest to highest)</h3>
+  <ol>
+    <li>Element selectors (e.g. <code>p</code>)</li>
+    <li>Class selectors (e.g. <code>.highlight</code>)</li>
+    <li>ID selectors (e.g. <code>#special-note</code>)</li>
+    <li>Inline styles (e.g. <code>style="..."</code>)</li>
+  </ol>
+</div>
+
+<a class="back" href="index.html">&larr; Back to Index</a>
+
+</body>
+</html>

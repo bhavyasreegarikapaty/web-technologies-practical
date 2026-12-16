@@ -1,0 +1,45 @@
+/* External Stylesheet - Experiment 3 */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+  color: #222;
+  line-height: 1.6;
+}
+
+h1 {
+  border-bottom: 2px solid #333;
+  padding-bottom: 8px;
+}
+
+/* Element selector */
+p {
+  color: #333;
+}
+
+/* Class selector */
+.highlight {
+  background-color: #fff3b0;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+/* ID selector */
+#special-note {
+  color: #1a4fa0;
+  font-weight: bold;
+}
+
+.box {
+  border: 1px solid #999;
+  border-radius: 6px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 20px;
+  color: #1a4fa0;
+}

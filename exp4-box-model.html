@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 4 - CSS Box Model &amp; Units</title>
+<link rel="stylesheet" href="exp4-box-model.css">
+</head>
+<body>
+
+<h1>CSS Box Model, Text Formatting &amp; Units</h1>
+
+<div class="section">
+  <h3>Box Model</h3>
+  <p>Every HTML element is a rectangular box made of <strong>content</strong>, <strong>padding</strong>, <strong>border</strong>, and <strong>margin</strong>, from the inside out.</p>
+  <div class="box-demo">
+    Content area<br>
+    (padding: 20px, border: 6px, margin: 20px)
+  </div>
+</div>
+
+<div class="section">
+  <h3>Text Formatting</h3>
+  <p class="bold">This text is bold.</p>
+  <p class="italic">This text is italic.</p>
+  <p class="underline">This text is underlined.</p>
+  <p class="colored">This text has a custom color.</p>
+  <p><span class="bg-light">This text has a background color applied to it.</span></p>
+</div>
+
+<div class="section">
+  <h3>CSS Units Comparison</h3>
+  <p>The boxes below are all meant to represent "roughly the same width" but are each sized using a different unit, to show how each one behaves.</p>
+  <div class="unit-row">
+    <div class="unit-box px-box">px (150px fixed)</div>
+    <div class="unit-box em-box">em (10em, relative to element font-size)</div>
+    <div class="unit-box rem-box">rem (10rem, relative to root font-size)</div>
+    <div class="unit-box pct-box">% (40% of parent)</div>
+  </div>
+</div>
+
+<a class="back" href="index.html" style="color:#1a4fa0;">&larr; Back to Index</a>
+
+</body>
+</html>
