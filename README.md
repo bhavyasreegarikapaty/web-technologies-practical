@@ -13,23 +13,5 @@
 - `exp7-bootstrap-grid.html`
 - `exp8-portfolio.html` / `exp8-portfolio.css`
 
-## Push to GitHub and enable Pages
 
-```bash
-# inside this folder
-git init
-git add .
-git commit -m "Web Technologies practical file"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<your-repo>.git
-git push -u origin main
-```
 
-Then on GitHub: go to **Settings → Pages**, under "Build and deployment" set
-**Source: Deploy from a branch**, branch **main**, folder **/(root)**, and save.
-Your site will be live at `https://<your-username>.github.io/<your-repo>/`
-within a minute or two, with `index.html` as the homepage.
-
-## Before submitting
-Replace `[Your Name]` and `[Your Roll No]` in `index.html` and `exp8-portfolio.html`
-with your actual details.
